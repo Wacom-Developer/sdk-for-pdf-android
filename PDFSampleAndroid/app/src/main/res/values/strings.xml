@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">PDF Sample</string>
+    <string name="loading">Loading PDF</string>
+</resources>
