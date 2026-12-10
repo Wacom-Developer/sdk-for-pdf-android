@@ -83,7 +83,10 @@ The license is supplied as a JWT text string, and is either:
 
 ### Setting up the license
 
-You may obtain either an evaluation license or a commercial license at: https://developer.wacom.com/en-us/developer-dashboard/license-keys. Alternatively, please contact your regional Wacom Sales representative. You can contact sales by going to https://developer.wacom.com/.
+The PDF SDK is provided as part of a bundle with the **Wacom Ink SDK for signatures** and the **Wacom Ink SDK for multi-display**. It is not available as an independent product.
+
+- **Evaluation license:** on the [License keys](https://developer.wacom.com/en-us/developer-dashboard/license-keys) page of the Developer Dashboard, select **Generate Evaluation License** for the Wacom Ink SDK for signatures **or** the Wacom Ink SDK for multi-display. This license includes the full PDF SDK.
+- **Commercial license:** contact your regional Wacom Sales representative, through https://developer.wacom.com/.
 
 Once you have a valid license, add it to the sample application:
 
